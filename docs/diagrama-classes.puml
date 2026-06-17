@@ -1,0 +1,73 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+class Cliente {
+  - int idCliente
+  - String nome
+  - String cpf
+  - String telefone
+  - String email
+  - String endereco
+  - LocalDate dataNascimento
+}
+
+class Conta {
+  - int numeroConta
+  - String agencia
+  - double saldo
+  - String tipoConta
+  - String statusConta
+  - LocalDate dataAbertura
+  - Cliente cliente
+  + boolean isAtiva()
+}
+
+class Transacao {
+  - int idTransacao
+  - String tipoTransacao
+  - double valor
+  - LocalDateTime dataHora
+  - String status
+  - Conta contaOrigem
+  - Conta contaDestino
+}
+
+class Usuario {
+  - int idUsuario
+  - String nome
+  - String login
+  - String senha
+  - String cargo
+  - String permissao
+}
+
+class Relatorio {
+  - int idRelatorio
+  - String tipoRelatorio
+  - LocalDateTime dataGeracao
+  - String descricao
+}
+
+class ClienteRepository
+class ContaRepository
+class TransacaoRepository
+class ClienteService
+class ContaService
+class TransacaoService
+class BancoMonetarioException
+class Main
+
+Cliente "1" -- "0..*" Conta
+Conta "1" -- "0..*" Transacao : contaOrigem
+Conta "0..1" -- "0..*" Transacao : contaDestino
+Usuario "1" -- "0..*" Relatorio
+
+ClienteService --> ClienteRepository
+ContaService --> ContaRepository
+ContaService --> ClienteService
+ContaService --> TransacaoService
+TransacaoService --> TransacaoRepository
+Main --> ClienteService
+Main --> ContaService
+BancoMonetarioException --|> RuntimeException
+@enduml

@@ -1,0 +1,45 @@
+@startuml
+left to right direction
+
+actor Cliente
+actor Atendente
+actor Gerente
+actor "Analista Financeiro" as AnalistaFinanceiro
+
+rectangle "Banco Monetario" {
+  usecase "Consultar saldo" as UCConsultarSaldo
+  usecase "Consultar extrato" as UCConsultarExtrato
+  usecase "Realizar transferencia" as UCTransferencia
+  usecase "Cadastrar cliente" as UCCadastrarCliente
+  usecase "Abrir conta" as UCAbrirConta
+  usecase "Realizar deposito" as UCDeposito
+  usecase "Realizar saque" as UCSaque
+  usecase "Gerar relatorios" as UCGerarRelatorios
+  usecase "Gerenciar contas" as UCGerenciarContas
+  usecase "Gerenciar usuarios" as UCGerenciarUsuarios
+  usecase "Analisar transacoes" as UCAnalisarTransacoes
+  usecase "Gerar relatorios financeiros" as UCGerarRelatoriosFinanceiros
+}
+
+Cliente --> UCConsultarSaldo
+Cliente --> UCConsultarExtrato
+Cliente --> UCTransferencia
+
+Atendente --> UCCadastrarCliente
+Atendente --> UCAbrirConta
+Atendente --> UCDeposito
+Atendente --> UCSaque
+
+Gerente --> UCGerarRelatorios
+Gerente --> UCGerenciarContas
+Gerente --> UCGerenciarUsuarios
+
+AnalistaFinanceiro --> UCAnalisarTransacoes
+AnalistaFinanceiro --> UCGerarRelatoriosFinanceiros
+
+UCTransferencia ..> UCConsultarSaldo : <<include>>
+UCSaque ..> UCConsultarSaldo : <<include>>
+UCGerarRelatorios ..> UCAnalisarTransacoes : <<include>>
+UCGerarRelatoriosFinanceiros ..> UCAnalisarTransacoes : <<include>>
+UCConsultarExtrato ..> UCConsultarSaldo : <<extend>>
+@enduml

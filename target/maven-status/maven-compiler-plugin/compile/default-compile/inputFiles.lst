@@ -1,0 +1,13 @@
+C:\Users\Felipe\Desktop\banco_Monetario\src\main\java\br\edu\ifsuldeminas\bancomonetario\exception\BancoMonetarioException.java
+C:\Users\Felipe\Desktop\banco_Monetario\src\main\java\br\edu\ifsuldeminas\bancomonetario\Main.java
+C:\Users\Felipe\Desktop\banco_Monetario\src\main\java\br\edu\ifsuldeminas\bancomonetario\model\Cliente.java
+C:\Users\Felipe\Desktop\banco_Monetario\src\main\java\br\edu\ifsuldeminas\bancomonetario\model\Conta.java
+C:\Users\Felipe\Desktop\banco_Monetario\src\main\java\br\edu\ifsuldeminas\bancomonetario\model\Relatorio.java
+C:\Users\Felipe\Desktop\banco_Monetario\src\main\java\br\edu\ifsuldeminas\bancomonetario\model\Transacao.java
+C:\Users\Felipe\Desktop\banco_Monetario\src\main\java\br\edu\ifsuldeminas\bancomonetario\model\Usuario.java
+C:\Users\Felipe\Desktop\banco_Monetario\src\main\java\br\edu\ifsuldeminas\bancomonetario\repository\ClienteRepository.java
+C:\Users\Felipe\Desktop\banco_Monetario\src\main\java\br\edu\ifsuldeminas\bancomonetario\repository\ContaRepository.java
+C:\Users\Felipe\Desktop\banco_Monetario\src\main\java\br\edu\ifsuldeminas\bancomonetario\repository\TransacaoRepository.java
+C:\Users\Felipe\Desktop\banco_Monetario\src\main\java\br\edu\ifsuldeminas\bancomonetario\service\ClienteService.java
+C:\Users\Felipe\Desktop\banco_Monetario\src\main\java\br\edu\ifsuldeminas\bancomonetario\service\ContaService.java
+C:\Users\Felipe\Desktop\banco_Monetario\src\main\java\br\edu\ifsuldeminas\bancomonetario\service\TransacaoService.java
